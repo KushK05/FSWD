@@ -1,0 +1,19 @@
+{
+  "name": "exp_7",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js local",
+    "local": "node index.js local",
+    "atlas": "node index.js atlas"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb": "^7.1.1"
+  }
+}
